@@ -6,7 +6,7 @@ Em js/script.js, altere CONFIG.drawAt (ISO 8601 com -03:00) e CONFIG.extraction.
 
 ## Pendências antes da publicação
 - Data de 20/12/2026, extração 06127-1 e horário previsto de 11h conferidos em 02/12/2026 no calendário da Caixa. Reconferir: https://www.caixa.gov.br/Downloads/caixa-loterias/Cronograma_12_Dezembro_2026.pdf e https://loterias.caixa.gov.br/Paginas/regras-sorteios.aspx. Cronograma sujeito a alterações.
-- Confirmar tratamento dos resultados fora de 0001 a 1000, inclusive 0000. Nenhum critério adicional foi implementado.
+- Critério revisado no artigo 05: resultados superiores a 1000 usam os três últimos algarismos; final 000 corresponde a 1000, inclusive 0000. Antes da publicação, confirmar a admissibilidade da alteração, formalizar a revisão e comunicar todos os participantes, pois a rifa já está em andamento. O PDF anterior precisa ser atualizado separadamente.
 - Confirmar autorização prévia e conformidade do regulamento junto à Secretaria de Prêmios e Apostas do Ministério da Fazenda, inclusive informações obrigatórias de divulgação: https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/promocao-comercial/promocao-comercial/quem-pode-realizar-operacoes
 - O artigo 04 mantém a redação de previsão do PDF fornecido.
 
